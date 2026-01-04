@@ -1,0 +1,177 @@
+[
+  {
+    "nama_resep": "Nasi Goreng Ayam",
+    "bahan": ["nasi", "ayam", "bawang putih", "kecap", "telur"],
+    "waktu_memasak": "20 menit",
+    "tingkat_kesulitan": "mudah",
+    "porsi": "2 orang"
+  },
+  {
+    "nama_resep": "Mie Goreng",
+    "bahan": ["mie", "telur", "bawang merah", "kecap", "sawi"],
+    "waktu_memasak": "15 menit",
+    "tingkat_kesulitan": "mudah",
+    "porsi": "1-2 orang"
+  },
+  {
+    "nama_resep": "Ayam Goreng Crispy",
+    "bahan": ["ayam", "tepung", "bawang putih", "garam"],
+    "waktu_memasak": "30 menit",
+    "tingkat_kesulitan": "sedang",
+    "porsi": "3 orang"
+  },
+  {
+    "nama_resep": "Ayam Bakar",
+    "bahan": ["ayam", "kecap", "bawang merah", "bawang putih"],
+    "waktu_memasak": "35 menit",
+    "tingkat_kesulitan": "sedang",
+    "porsi": "3 orang"
+  },
+  {
+    "nama_resep": "Sate Ayam",
+    "bahan": ["ayam", "kacang tanah", "kecap", "bawang"],
+    "waktu_memasak": "40 menit",
+    "tingkat_kesulitan": "sedang",
+    "porsi": "4 orang"
+  },
+  {
+    "nama_resep": "Bakso Kuah",
+    "bahan": ["bakso", "mie", "seledri", "bawang goreng"],
+    "waktu_memasak": "25 menit",
+    "tingkat_kesulitan": "mudah",
+    "porsi": "2 orang"
+  },
+  {
+    "nama_resep": "Soto Ayam",
+    "bahan": ["ayam", "soun", "telur", "bawang goreng"],
+    "waktu_memasak": "40 menit",
+    "tingkat_kesulitan": "sedang",
+    "porsi": "4 orang"
+  },
+  {
+    "nama_resep": "Rendang Daging",
+    "bahan": ["daging sapi", "santan", "cabai", "rempah"],
+    "waktu_memasak": "120 menit",
+    "tingkat_kesulitan": "sulit",
+    "porsi": "5 orang"
+  },
+  {
+    "nama_resep": "Sayur Asem",
+    "bahan": ["jagung", "melinjo", "kacang panjang", "asam"],
+    "waktu_memasak": "30 menit",
+    "tingkat_kesulitan": "mudah",
+    "porsi": "4 orang"
+  },
+  {
+    "nama_resep": "Capcay",
+    "bahan": ["wortel", "kembang kol", "sawi", "ayam"],
+    "waktu_memasak": "20 menit",
+    "tingkat_kesulitan": "mudah",
+    "porsi": "3 orang"
+  },
+  {
+    "nama_resep": "Tempe Goreng",
+    "bahan": ["tempe", "bawang putih", "garam"],
+    "waktu_memasak": "10 menit",
+    "tingkat_kesulitan": "mudah",
+    "porsi": "2 orang"
+  },
+  {
+    "nama_resep": "Tahu Bacem",
+    "bahan": ["tahu", "gula merah", "kecap", "bawang"],
+    "waktu_memasak": "30 menit",
+    "tingkat_kesulitan": "mudah",
+    "porsi": "3 orang"
+  },
+  {
+    "nama_resep": "Ikan Goreng",
+    "bahan": ["ikan", "bawang putih", "jeruk nipis"],
+    "waktu_memasak": "25 menit",
+    "tingkat_kesulitan": "mudah",
+    "porsi": "3 orang"
+  },
+  {
+    "nama_resep": "Ikan Bakar",
+    "bahan": ["ikan", "kecap", "cabai", "bawang"],
+    "waktu_memasak": "35 menit",
+    "tingkat_kesulitan": "sedang",
+    "porsi": "3 orang"
+  },
+  {
+    "nama_resep": "Sup Ayam",
+    "bahan": ["ayam", "wortel", "kentang", "seledri"],
+    "waktu_memasak": "30 menit",
+    "tingkat_kesulitan": "mudah",
+    "porsi": "4 orang"
+  },
+  {
+    "nama_resep": "Perkedel Kentang",
+    "bahan": ["kentang", "telur", "bawang"],
+    "waktu_memasak": "25 menit",
+    "tingkat_kesulitan": "mudah",
+    "porsi": "3 orang"
+  },
+  {
+    "nama_resep": "Nasi Uduk",
+    "bahan": ["beras", "santan", "daun salam"],
+    "waktu_memasak": "40 menit",
+    "tingkat_kesulitan": "sedang",
+    "porsi": "4 orang"
+  },
+  {
+    "nama_resep": "Nasi Kuning",
+    "bahan": ["beras", "kunyit", "santan"],
+    "waktu_memasak": "45 menit",
+    "tingkat_kesulitan": "sedang",
+    "porsi": "5 orang"
+  },
+  {
+    "nama_resep": "Gado-Gado",
+    "bahan": ["sayuran", "tahu", "telur", "bumbu kacang"],
+    "waktu_memasak": "25 menit",
+    "tingkat_kesulitan": "mudah",
+    "porsi": "3 orang"
+  },
+  {
+    "nama_resep": "Pecel",
+    "bahan": ["sayuran", "bumbu kacang"],
+    "waktu_memasak": "20 menit",
+    "tingkat_kesulitan": "mudah",
+    "porsi": "3 orang"
+  },
+  {
+    "nama_resep": "Martabak Telur",
+    "bahan": ["telur", "kulit lumpia", "daun bawang"],
+    "waktu_memasak": "30 menit",
+    "tingkat_kesulitan": "sedang",
+    "porsi": "3 orang"
+  },
+  {
+    "nama_resep": "Pisang Goreng",
+    "bahan": ["pisang", "tepung", "gula"],
+    "waktu_memasak": "15 menit",
+    "tingkat_kesulitan": "mudah",
+    "porsi": "2 orang"
+  },
+  {
+    "nama_resep": "Donat",
+    "bahan": ["tepung", "ragi", "gula", "telur"],
+    "waktu_memasak": "60 menit",
+    "tingkat_kesulitan": "sedang",
+    "porsi": "5 orang"
+  },
+  {
+    "nama_resep": "Pancake",
+    "bahan": ["tepung", "telur", "susu"],
+    "waktu_memasak": "20 menit",
+    "tingkat_kesulitan": "mudah",
+    "porsi": "2 orang"
+  },
+  {
+    "nama_resep": "Es Teh Manis",
+    "bahan": ["teh", "gula", "es batu"],
+    "waktu_memasak": "5 menit",
+    "tingkat_kesulitan": "mudah",
+    "porsi": "1 orang"
+  }
+]
